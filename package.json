@@ -9,7 +9,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Alastor279/first_code_node.git"
+    "url": "git+https://github.com/Alastor279/first_code_node.git",
+    "prisma:studio": "npx prisma studio",
+    "prisma:generate": "npx prisma generate",
+    "prisma:push": "npx prisma db push"
+
   },
   "author": "Juan Carlos",
   "license": "ISC",

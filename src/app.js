@@ -4,6 +4,8 @@ const PORT = 3000;
 import user from "./route/user.js";
 
 
+app.use(express.json());
+
 app.use("/user", user);
 
 
